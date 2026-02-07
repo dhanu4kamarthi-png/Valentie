@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #fce4ec;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+        }
+        h1 {
+            color: #d81b60;
+        }
+        .buttons {
+            margin-top: 20px;
+        }
+        .yes-button {
+            padding: 10px 20px;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        .yes-button:hover {
+            background-color: #45a049;
+        }
+        .no-button {
+            padding: 10px 20px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            position: relative;
+            transition: transform 0.2s;
+        }
+        .no-button:hover {
+            transform: translateX(10px);
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Happy Valentine's Day!</h1>
+        <p>Would you be my Valentine?</p>
+        <div class="buttons">
+            <button class="yes-button" onclick="alert('Yay! You made my day!');">Yes</button>
+            <button class="no-button">No</button>
+        </div>
+    </div>
+</body>
+</html>
